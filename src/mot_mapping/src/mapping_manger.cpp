@@ -39,9 +39,9 @@ void MappingRos::init() {
   std::cout << "INIT!" << std::endl;
 
   cloud_sub_.reset(
-      new message_filters::Subscriber<sensor_msgs::PointCloud2>(nh, "/map_generator/obj_cloud", 50));
+      new message_filters::Subscriber<sensor_msgs::PointCloud2>(nh, mp_->lidar_topic, 50));
   odom_sub_.reset(
-      new message_filters::Subscriber<nav_msgs::Odometry>(nh, "/drone_0_visual_slam/odom", 25));
+      new message_filters::Subscriber<nav_msgs::Odometry>(nh, mp_->odom_topic, 25));
   sync_cloud_odom_.reset(new message_filters::Synchronizer<MappingRos::SyncPolicyCloudOdom>(
       MappingRos::SyncPolicyCloudOdom(100), *cloud_sub_, *odom_sub_));
   sync_cloud_odom_->registerCallback(boost::bind(&MappingRos::cloudOdomCallback, this, _1, _2));

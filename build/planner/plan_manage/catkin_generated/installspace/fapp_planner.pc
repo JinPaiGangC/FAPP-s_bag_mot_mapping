@@ -1,0 +1,8 @@
+prefix=/home/y7000/FAPP/install
+
+Name: fapp_planner
+Description: Description of fapp_planner
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lfapp_planner
+Requires: plan_env path_searching traj_opt traj_utils

@@ -1,0 +1,16 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/y7000/FAPP/devel/lib/python3/dist-packages",
+        "/home/y7000/Intent_MPC_ws/devel/lib/python3/dist-packages",
+        "/home/y7000/IPC_ws/devel/lib/python3/dist-packages",
+        "/home/y7000/Camera_ws/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/y7000/FAPP/devel/lib/python3/dist-packages",
+        "/home/y7000/Intent_MPC_ws/devel/lib/python3/dist-packages",
+        "/home/y7000/IPC_ws/devel/lib/python3/dist-packages",
+        "/home/y7000/Camera_ws/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ]
+}

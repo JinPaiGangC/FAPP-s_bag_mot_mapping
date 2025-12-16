@@ -1,0 +1,54 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/y7000/FAPP/devel/include/**",
+        "/home/y7000/Intent_MPC_ws/devel/include/**",
+        "/home/y7000/IPC_ws/devel/include/**",
+        "/home/y7000/Camera_ws/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/home/y7000/IPC_ws/src/IPC/mars_uav_sim/uav_simulator/aros_util/include/**",
+        "/home/y7000/Intent_MPC_ws/src/Intent-MPC/autonomous_flight/include/**",
+        "/home/y7000/IPC_ws/src/IPC/mars_uav_sim/uav_simulator/depth_gene/include/**",
+        "/home/y7000/Intent_MPC_ws/src/Intent-MPC/dynamic_predictor/include/**",
+        "/home/y7000/FAPP/src/planner/plan_manage/include/**",
+        "/home/y7000/Intent_MPC_ws/src/Intent-MPC/global_planner/include/**",
+        "/home/y7000/IPC_ws/src/IPC/IPC/include/**",
+        "/home/y7000/Intent_MPC_ws/src/Intent-MPC/map_manager/include/**",
+        "/home/y7000/FAPP/src/simulation/uav_simulator/mockamap/include/**",
+        "/home/y7000/FAPP/src/mot_mapping/include/**",
+        "/home/y7000/IPC_ws/src/IPC/mars_uav_sim/uav_simulator/Utils/multi_map_server/include/**",
+        "/home/y7000/Intent_MPC_ws/src/Intent-MPC/onboard_detector/include/**",
+        "/home/y7000/FAPP/src/planner/path_searching/include/**",
+        "/home/y7000/IPC_ws/src/IPC/mars_uav_sim/perfect_drone_sim/include/**",
+        "/home/y7000/FAPP/src/planner/plan_env/include/**",
+        "/home/y7000/FAPP/src/simulation/Utils/pose_utils/include/**",
+        "/home/y7000/FAPP/src/simulation/Utils/quadrotor_msgs/include/**",
+        "/home/y7000/Camera_ws/src/realsense-ros/realsense2_camera/include/**",
+        "/home/y7000/FAPP/src/simulation/Utils/selected_points_publisher/include/**",
+        "/home/y7000/FAPP/src/simulation/uav_simulator/so3_control/include/**",
+        "/home/y7000/IPC_ws/src/IPC/mars_uav_sim/uav_simulator/so3_controller/include/**",
+        "/home/y7000/IPC_ws/src/IPC/mars_uav_sim/uav_simulator/so3_quadrotor/include/**",
+        "/home/y7000/FAPP/src/simulation/uav_simulator/so3_quadrotor_simulator/include/**",
+        "/home/y7000/Intent_MPC_ws/src/Intent-MPC/time_optimizer/include/**",
+        "/home/y7000/Intent_MPC_ws/src/Intent-MPC/tracking_controller/include/**",
+        "/home/y7000/FAPP/src/planner/traj_opt/include/**",
+        "/home/y7000/FAPP/src/planner/traj_utils/include/**",
+        "/home/y7000/Intent_MPC_ws/src/Intent-MPC/trajectory_planner/include/**",
+        "/home/y7000/Intent_MPC_ws/src/Intent-MPC/uav_simulator/include/**",
+        "/home/y7000/FAPP/src/simulation/uav_simulator/uav_utils/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}
